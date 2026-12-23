@@ -1,7 +1,8 @@
+streamlit>=1.50
 numpy
 opencv-python-headless
 scikit-image
-scikit-learn
 matplotlib
-ipywidgets
-jupyterlab
+pandas
+altair
+pillow
